@@ -1,0 +1,7 @@
+# Raw data: fetched by 04_Source_Code/download_data.py
+02_Original_Dataset/seismic.segy
+02_Original_Dataset/Mobil_migration_well_logs.pdf
+# Large intermediate arrays
+work/
+__pycache__/
+.ipynb_checkpoints/

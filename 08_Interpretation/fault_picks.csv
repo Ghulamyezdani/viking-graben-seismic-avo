@@ -1,0 +1,5 @@
+name,cmp_top,twt_top_s,cmp_base,twt_base_s,confidence
+F1,440,1.80,462,2.42,moderate
+F2,948,2.20,1000,2.62,low
+F3,1062,2.20,1118,2.62,moderate
+F4,1722,2.60,1752,3.05,low
